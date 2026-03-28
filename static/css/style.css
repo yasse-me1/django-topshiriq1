@@ -1,0 +1,209 @@
+/* ==========================
+   RESET
+========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* ==========================
+   BODY
+========================== */
+body {
+    background-color: #f9f9f9;
+    padding: 20px;
+    color: #333;
+}
+
+/* ==========================
+   HEADERS
+========================== */
+h1, h2, h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+.btn, button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #0077ff;
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover, button:hover {
+    background-color: #0056b3;
+}
+
+/* ==========================
+   PRODUCT GRID (LIST PAGE)
+========================== */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+/* ==========================
+   CARD STYLE
+========================== */
+.card {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* CARD IMAGE */
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* CARD TITLE */
+.card h2 {
+    font-size: 18px;
+    margin-bottom: 5px;
+    color: #222;
+}
+
+/* CARD PRICE */
+.price {
+    font-size: 16px;
+    color: #e63946;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* ==========================
+   DETAIL PAGE
+========================== */
+.detail {
+    max-width: 700px;
+    margin: 30px auto;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.detail img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.detail p {
+    margin-bottom: 15px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* ==========================
+   FORM STYLES (ADD/EDIT)
+========================== */
+form {
+    max-width: 500px;
+    margin: 30px auto;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+form input[type="text"],
+form input[type="number"],
+form input[type="file"],
+form textarea,
+form select {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    outline: none;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+form button {
+    width: 100%;
+}
+
+/* ==========================
+   DELETE CONFIRM PAGE
+========================== */
+.delete-container {
+    max-width: 400px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.delete-container p {
+    margin-bottom: 20px;
+    font-size: 18px;
+    color: #555;
+}
+
+/* ==========================
+   LINKS
+========================== */
+a {
+    color: #0077ff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #0056b3;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+@media (max-width: 600px) {
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    form, .detail, .delete-container {
+        padding: 20px;
+    }
+}
